@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+}
+
+aside {
+    position: fixed;
+    width: 220px;
+    height: 100%;
+    background: #17365d;
+    padding: 25px;
+    color: white;
+}
+
+aside a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 0;
+}
+
+.content {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px 25px;
+    border: 1px solid #ddd;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #17365d;
+}
+
+.profile {
+    background: white;
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    position: relative;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.number {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: red;
+    color: white;
+    padding: 5px 9px;
+    border-radius: 50%;
+}
+
+.passed {
+    background: #d8f3dc;
+    padding: 10px;
+}
+
+.failed {
+    background: #ffd6d6;
+    padding: 10px;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    background: #17365d;
+    color: white;
+}
+
+@media (max-width: 800px) {
+    aside {
+        width: 160px;
+    }
+
+    .content {
+        margin-left: 160px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    aside {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .content {
+        margin-left: 0;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+}
